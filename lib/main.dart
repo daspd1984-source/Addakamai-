@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'screens/live_screen.dart';
 import 'screens/reels_screen.dart';
 import 'screens/chat_screen.dart';
+import 'screens/profile_screen.dart';
+
 
 void main() {
   runApp(AddaKamaiApp());
@@ -34,7 +36,7 @@ class _HomePageState extends State<HomePage> {
     ReelsScreen(),
     LiveScreen(),
     ChatScreen(),
-    Center(child: Text('Profile', style: TextStyle(fontSize: 24))),
+    ProfileScreen(),
   ];
 
   void _onItemTapped(int index) {
