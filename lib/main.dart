@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'screens/live_screen.dart';
 import 'screens/reels_screen.dart';
+import 'screens/chat_screen.dart';
 
 void main() {
   runApp(AddaKamaiApp());
@@ -32,7 +33,7 @@ class _HomePageState extends State<HomePage> {
     Center(child: Text('Home - Adda', style: TextStyle(fontSize: 24))),
     ReelsScreen(),
     LiveScreen(),
-    Center(child: Text('Chat', style: TextStyle(fontSize: 24))),
+    ChatScreen(),
     Center(child: Text('Profile', style: TextStyle(fontSize: 24))),
   ];
 
