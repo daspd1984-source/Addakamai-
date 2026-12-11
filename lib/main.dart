@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'screens/live_screen.dart';
 
 void main() {
   runApp(AddaKamaiApp());
@@ -29,7 +30,7 @@ class _HomePageState extends State<HomePage> {
   final List<Widget> _pages = [
     Center(child: Text('Home - Adda', style: TextStyle(fontSize: 24))),
     Center(child: Text('Reels', style: TextStyle(fontSize: 24))),
-    Center(child: Text('Live', style: TextStyle(fontSize: 24))),
+    LiveScreen(),
     Center(child: Text('Chat', style: TextStyle(fontSize: 24))),
     Center(child: Text('Profile', style: TextStyle(fontSize: 24))),
   ];
