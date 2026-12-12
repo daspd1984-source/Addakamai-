@@ -1,4 +1,8 @@
 import 'package:flutter/material.dart';
+import 'screens/reels_screen.dart';
+import 'screens/live_screen.dart';
+import 'screens/chat_screen.dart';
+import 'screens/profile_screen.dart';
 import 'screens/home_screen.dart';
 
 void main() {
@@ -30,10 +34,10 @@ class _HomePageState extends State<HomePage> {
 
   final List<Widget> _pages = [
     HomeScreen(),
-    Center(child: Text('Reel - Coming Soon', style: TextStyle(fontSize: 20))),
-    Center(child: Text('Live - Coming Soon', style: TextStyle(fontSize: 20))),
-    Center(child: Text('Chat - Coming Soon', style: TextStyle(fontSize: 20))),
-    Center(child: Text('Profile - Coming Soon', style: TextStyle(fontSize: 20))),
+    ReelsScreen(),
+    LiveScreen(),
+    ChatScreen(),
+    ProfileScreen(),
   ];
 
   @override
