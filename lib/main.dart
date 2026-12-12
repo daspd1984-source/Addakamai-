@@ -3,7 +3,7 @@ import 'screens/live_screen.dart';
 import 'screens/reels_screen.dart';
 import 'screens/chat_screen.dart';
 import 'screens/profile_screen.dart';
-
+import 'screens/login_screen.dart';
 
 void main() {
   runApp(AddaKamaiApp());
@@ -18,7 +18,7 @@ class AddaKamaiApp extends StatelessWidget {
       theme: ThemeData(
         primarySwatch: Colors.purple,
       ),
-      home: HomePage(),
+      home: LoginScreen(),
     );
   }
 }
