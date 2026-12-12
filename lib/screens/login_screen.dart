@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-
+import '../main.dart';
 class LoginScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
@@ -24,7 +24,9 @@ class LoginScreen extends StatelessWidget {
               height: 50,
               child: ElevatedButton(
                 style: ElevatedButton.styleFrom(backgroundColor: Colors.teal),
-                onPressed: () {},
+                onPressed: () {
+  Navigator.push(context, MaterialPageRoute(builder: (context) => MainApp()));
+                },
                 child: Text('Login', style: TextStyle(fontSize: 18, color: Colors.white)),
               ),
             ),
