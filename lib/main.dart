@@ -30,9 +30,9 @@ class _HomePageState extends State<HomePage> {
 
   final List<Widget> _pages = [
     HomeScreen(),
-    Center(child: Text('Reels - Coming Soon', style: TextStyle(fontSize: 20))),
-    Center(child: Text('Shop - Coming Soon', style: TextStyle(fontSize: 20))),
-    Center(child: Text('Wallet - Coming Soon', style: TextStyle(fontSize: 20))),
+    Center(child: Text('Reel - Coming Soon', style: TextStyle(fontSize: 20))),
+    Center(child: Text('Live - Coming Soon', style: TextStyle(fontSize: 20))),
+    Center(child: Text('Chat - Coming Soon', style: TextStyle(fontSize: 20))),
     Center(child: Text('Profile - Coming Soon', style: TextStyle(fontSize: 20))),
   ];
 
@@ -53,8 +53,8 @@ class _HomePageState extends State<HomePage> {
         items: [
           BottomNavigationBarItem(icon: Icon(Icons.home), label: 'Home'),
           BottomNavigationBarItem(icon: Icon(Icons.video_library), label: 'Reels'),
-          BottomNavigationBarItem(icon: Icon(Icons.shopping_bag), label: 'Shop'),
-          BottomNavigationBarItem(icon: Icon(Icons.account_balance_wallet), label: 'Wallet'),
+          BottomNavigationBarItem(icon: Icon(Icons.live_tv), label: 'Live'),
+          BottomNavigationBarItem(icon: Icon(Icons.chat_), label: 'Chat'),
           BottomNavigationBarItem(icon: Icon(Icons.person), label: 'Profile'),
         ],
       ),
