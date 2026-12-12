@@ -1,24 +1,21 @@
 import 'package:flutter/material.dart';
-import 'screens/live_screen.dart';
-import 'screens/reels_screen.dart';
-import 'screens/chat_screen.dart';
-import 'screens/profile_screen.dart';
-import 'screens/login_screen.dart';
+import 'screens/home_screen.dart';
 
 void main() {
-  runApp(AddaKamaiApp());
+  runApp(MyApp());
 }
 
-class AddaKamaiApp extends StatelessWidget {
+class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      debugShowCheckedModeBanner: false,
       title: 'AddaKamai',
+      debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        primarySwatch: Colors.purple,
+        primarySwatch: Colors.indigo,
+        scaffoldBackgroundColor: Color(0xFFF5F5F5),
       ),
-      home: LoginScreen(),
+      home: HomePage(),
     );
   }
 }
@@ -29,39 +26,35 @@ class HomePage extends StatefulWidget {
 }
 
 class _HomePageState extends State<HomePage> {
-  int _selectedIndex = 0;
+  int _currentIndex = 0;
 
   final List<Widget> _pages = [
-    Center(child: Text('Home - Adda', style: TextStyle(fontSize: 24))),
-    ReelsScreen(),
-    LiveScreen(),
-    ChatScreen(),
-    ProfileScreen(),
+    HomeScreen(),
+    Center(child: Text('Reels - Coming Soon', style: TextStyle(fontSize: 20))),
+    Center(child: Text('Shop - Coming Soon', style: TextStyle(fontSize: 20))),
+    Center(child: Text('Wallet - Coming Soon', style: TextStyle(fontSize: 20))),
+    Center(child: Text('Profile - Coming Soon', style: TextStyle(fontSize: 20))),
   ];
-
-  void _onItemTapped(int index) {
-    setState(() {
-      _selectedIndex = index;
-    });
-  }
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: Text('AddaKamai'),
-        centerTitle: true,
-      ),
-      body: _pages[_selectedIndex],
+      body: _pages[_currentIndex],
       bottomNavigationBar: BottomNavigationBar(
+        currentIndex: _currentIndex,
+        onTap: (index) {
+          setState(() {
+            _currentIndex = index;
+          });
+        },
         type: BottomNavigationBarType.fixed,
-        currentIndex: _selectedIndex,
-        onTap: _onItemTapped,
+        selectedItemColor: Color(0xFF1A237E),
+        unselectedItemColor: Colors.grey,
         items: [
           BottomNavigationBarItem(icon: Icon(Icons.home), label: 'Home'),
           BottomNavigationBarItem(icon: Icon(Icons.video_library), label: 'Reels'),
-          BottomNavigationBarItem(icon: Icon(Icons.live_tv), label: 'Live'),
-          BottomNavigationBarItem(icon: Icon(Icons.chat), label: 'Chat'),
+          BottomNavigationBarItem(icon: Icon(Icons.shopping_bag), label: 'Shop'),
+          BottomNavigationBarItem(icon: Icon(Icons.account_balance_wallet), label: 'Wallet'),
           BottomNavigationBarItem(icon: Icon(Icons.person), label: 'Profile'),
         ],
       ),
