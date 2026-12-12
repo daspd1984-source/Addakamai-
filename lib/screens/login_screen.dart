@@ -25,7 +25,7 @@ class LoginScreen extends StatelessWidget {
               child: ElevatedButton(
                 style: ElevatedButton.styleFrom(backgroundColor: Colors.teal),
                 onPressed: () {
-  Navigator.push(context, MaterialPageRoute(builder: (context) => MainApp()));
+  Navigator.push(context, MaterialPageRoute(builder: (context) => HomePage()));
                 },
                 child: Text('Login', style: TextStyle(fontSize: 18, color: Colors.white)),
               ),
