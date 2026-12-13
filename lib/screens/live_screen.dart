@@ -31,7 +31,7 @@ class LiveScreen extends StatelessWidget {
             title: Text(title, style: TextStyle(fontWeight: FontWeight.bold)),
             subtitle: Text('$subtitle • $viewers'),
             trailing: ElevatedButton(
-              onPressed: () {},
+              onPressed: () => ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text('Live e Join hoitase... $title'))),
               child: Text('Join'),
               style: ElevatedButton.styleFrom(backgroundColor: Colors.red),
             ),
