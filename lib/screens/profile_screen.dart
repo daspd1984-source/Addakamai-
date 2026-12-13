@@ -22,7 +22,7 @@ class ProfileScreen extends StatelessWidget {
             ],
           ),
           SizedBox(height: 20),
-          ListTile(leading: Icon(Icons.settings), title: Text('Settings')),
+          ListTile(leading: Icon(Icons.settings), title: Text('Settings'), onTap: () => ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Settings khultase...')))),
           ListTile(leading: Icon(Icons.bookmark), title: Text('Saved')),
           ListTile(leading: Icon(Icons.logout), title: Text('Logout')),
         ],
