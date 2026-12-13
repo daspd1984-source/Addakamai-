@@ -42,13 +42,13 @@ class ReelsScreen extends StatelessWidget {
                 right: 16,
                 child: Column(
                   children: [
-                    Icon(Icons.favorite, color: Colors.white, size: 32),
+                    GestureDetector(onTap: () => ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Reel Liked! ❤️'))), child: Icon(Icons.favorite, color: Colors.white, size: 32)),
                     Text('1.2K', style: TextStyle(color: Colors.white)),
                     SizedBox(height: 16),
-                    Icon(Icons.comment, color: Colors.white, size: 32),
+                    GestureDetector(onTap: () => ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Reel Comment khultase...'))), child: Icon(Icons.comment, color: Colors.white, size: 32)),
                     Text('150', style: TextStyle(color: Colors.white)),
                     SizedBox(height: 16),
-                    Icon(Icons.share, color: Colors.white, size: 32),
+                    GestureDetector(onTap: () => ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Reel Share khultase...'))), child: Icon(Icons.share, color: Colors.white, size: 32)),
                     Text('Share', style: TextStyle(color: Colors.white)),
                   ],
                 ),
