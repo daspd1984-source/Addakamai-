@@ -189,9 +189,9 @@ class _HomeScreenState extends State<HomeScreen> {
                     Row(
                       mainAxisAlignment: MainAxisAlignment.spaceAround,
                       children: [
-                        Row(children: [Icon(Icons.thumb_up, color: Colors.teal, size: 20), Text(' ${p['likes']}')]),
-                        Row(children: [Icon(Icons.message, color: Colors.teal, size: 20), Text(' 0')]),
-                        Row(children: [Icon(Icons.upload), Text(' Share')]),
+                        GestureDetector(onTap: () { ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Post Liked! ❤️'))); }, child: Row(children: [Icon(Icons.thumb_up, color: Colors.teal, size: 20), Text(' Like')])),
+                        GestureDetector(onTap: () { ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Comment khultase...'))); }, child: Row(children: [Icon(Icons.message, color: Colors.teal, size: 20), Text(' 0')])),
+                        GestureDetector(onTap: () { ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Share khultase...'))); }, child: Row(children: [Icon(Icons.upload), Text(' Share')])),
                       ],
                     ),
                   ],
