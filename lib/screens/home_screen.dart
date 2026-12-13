@@ -151,7 +151,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 SizedBox(height: 10),
                 Row(
                   children: [
-                    Expanded(child: ElevatedButton(onPressed: () {}, child: Text('Add Money'))),
+                    Expanded(child: ElevatedButton(onPressed: () { ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Add Money khultase... 500 Taka Added!'))); },, child: Text('Add Money'))),
                     SizedBox(width: 10),
                     Expanded(child: ElevatedButton(onPressed: () {}, child: Text('Withdraw'))),
                   ],
